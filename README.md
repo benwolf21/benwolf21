@@ -29,6 +29,14 @@ I turn messy real-world processes into working software, test it, and help the p
 <br><b><a href="https://benwolf21.github.io/wolf-mixing/">Music Production Website</a></b>: my site for custom beats, mixing and mastering, and full song production, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/wolf-mixing">code</a>).
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/benwolf21/convert-flower"><img src="docs/convert-flower.png" alt="Convert Flower"></a>
+<br><b><a href="https://github.com/benwolf21/convert-flower">Convert Flower</a></b>: a file converter that runs on your own computer. It reads what a file really is before trusting its name, then converts images, video, audio, archives, spreadsheets and documents, and shows the GPS position and camera hidden in your photos before saving a clean copy. Python, with a web page and a command line, 42 tests.
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 **Also built (private):** a macOS music-production app (Swift and Python) with a sound-recognition model, and more audio plug-ins in C++ (JUCE). Before software I spent twelve years as a music producer and recording engineer.
