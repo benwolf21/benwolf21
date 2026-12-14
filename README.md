@@ -35,8 +35,8 @@ I turn messy real-world processes into working software, test it, and help the p
 <br><b><a href="https://github.com/benwolf21/convert-flower">Convert Flower</a></b>: a file converter that runs on your own computer. It reads what a file really is before trusting its name, then converts images, video, audio, archives, spreadsheets and documents, and shows the GPS position and camera hidden in your photos before saving a clean copy. Python, with a web page and a command line, 42 tests.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo in Rust"></a>
-<br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo in Rust</a></b>: my true-peak brickwall limiter translated from C++ to Rust, and proven against the original: in six setups every output sample matches the C++ engine to within 0.00002. Built as a VST3, CLAP and standalone plug-in with nih-plug, plus a command-line render tool.
+<a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a>
+<br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b>: my true-peak brickwall limiter as a VST3, Audio Unit, CLAP and standalone plug-in, written in Rust and proven against my original C++ engine: in six setups every output sample matches to within 0.00002, and the Audio Unit passes Apple's validator.
 </td>
 </tr>
 </table>
