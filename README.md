@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" alt="Software implementation and technical support. Software built around the people who use it: I map the workflow, build the software, test every feature and support the team. An owl with its wings raised, surrounded by icons of apps I built, music notes and sound waves." width="100%"></p>
+<p align="center"><img src="docs/banner.svg" alt="Software implementation and technical support. Software built around the people who use it: I map the workflow, build the software, test every feature and support the team. An owl with its wings raised, surrounded by icons of apps I built, a hummingbird and music notes." width="100%"></p>
 
 ### Hi, I'm Benjamin (Ben) Abrahami
 
