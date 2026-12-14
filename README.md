@@ -4,9 +4,10 @@
 <p>I work in <b>English and French</b> in Los Angeles. I’ve spent 12 years recording and mixing music, and I take custom orders at a bakery. My projects bring those two worlds together through <b>technical support, software QA and product training</b>.</p>
 <h3>Try a case in English or French</h3>
 <ul>
-<li><a href="https://benwolf21.github.io/counter/"><b>Work the support desk</b></a> · A cashier retries an order. Trace both requests and decide whether the kitchen needs to act. <a href="https://benwolf21.github.io/counter/#fr" lang="fr">En français</a></li>
-<li><a href="https://benwolf21.github.io/halo/#lab"><b>Test two audio exports</b></a> · Inspect the WAV files, change the simulated sample rate and explain why a loop drifts. <a href="https://benwolf21.github.io/halo/#fr" lang="fr">En français</a></li>
-<li><a href="https://benwolf21.github.io/pilot/"><b>Review a customer rollout</b></a> · Compare paper and app results across three fictional trials, then prepare a note for the shift lead. <a href="https://benwolf21.github.io/pilot/#fr" lang="fr">En français</a></li>
+<li><a href="https://benwolf21.github.io/counter/"><b>Work the support desk</b></a> · <a href="https://benwolf21.github.io/counter/#fr" lang="fr">Traiter une demande</a> — Trace two requests from a cashier and decide whether the kitchen needs to act.</li>
+<li><a href="https://benwolf21.github.io/halo/channel/"><b>Restore a missing bass part</b></a> · <a href="https://benwolf21.github.io/halo/channel/#fr" lang="fr">Retrouver la basse</a> — Isolate each channel, try three repairs and check the exported samples.</li>
+<li><a href="https://benwolf21.github.io/halo/#lab"><b>Test loop timing</b></a> · <a href="https://benwolf21.github.io/halo/#lab-fr" lang="fr">Vérifier la synchronisation</a> — Compare two WAV files and simulate a sample rate error to explain the drift.</li>
+<li><a href="https://benwolf21.github.io/pilot/"><b>Review a customer rollout</b></a> · <a href="https://benwolf21.github.io/pilot/#fr" lang="fr">Évaluer un déploiement</a> — Compare three trials, simulate a failed recovery and download a shift handoff.</li>
 </ul>
 <table>
 <tr>
@@ -15,7 +16,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/benwolf21/convert-flower"><img src="docs/convert-flower.png" alt="Convert Flower"></a><br><b><a href="https://github.com/benwolf21/convert-flower">Convert Flower</a></b><br>A one-second test WAV with half its audio already missing still passed a conversion check. Convert Flower now checks the declared length before saving a copy.<br><a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/troubleshooting/file-type.md">File type test</a> · <a href="https://github.com/benwolf21/convert-flower/blob/main/docs/incomplete-wav.md">WAV recovery guide</a></td>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a><br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b><br>Comparing the Rust limiter with the original C++ engine exposed a loudness meter that read 0.26 dB low.<br><a href="https://github.com/benwolf21/technical-support-portfolio/tree/main/audio">Inspect six audio tests</a> · <a href="https://benwolf21.github.io/halo/">Hear the limiter</a> · <a href="https://benwolf21.github.io/halo/channel/">Diagnose a silent channel</a></td>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a><br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b><br>Comparing the Rust limiter with the original C++ engine exposed a loudness meter that read 0.26 dB low.<br><a href="https://github.com/benwolf21/technical-support-portfolio/tree/main/audio">Inspect six audio tests</a> · <a href="https://benwolf21.github.io/halo/">Hear the limiter</a> · <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/audio/stereo.md">Check stereo exports with Python</a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/benwolf21/uriel-eq"><img src="docs/uriel.png" alt="Uriel EQ"></a><br><b><a href="https://github.com/benwolf21/uriel-eq">Uriel EQ</a></b><br>This EQ reported 47 samples of delay at startup, then 58 on the first block. The fix keeps bypass aligned.<br><a href="https://github.com/benwolf21/uriel-eq#hear-it">Hear the guitar</a> · <a href="https://github.com/benwolf21/uriel-eq/pull/1">Check the timing fix</a></td>
