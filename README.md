@@ -20,15 +20,18 @@ I turn messy real-world processes into working software, test it, and help the p
 </td>
 </tr>
 <tr>
-
 <td width="50%" valign="top">
-<a href="https://benwolf21.github.io/wolf-mixing/"><img src="docs/wolf-mixing.png" alt="Wolf Mixing"></a>
-<br><b><a href="https://benwolf21.github.io/wolf-mixing/">Wolf Mixing</a></b>: my music production and mixing website, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/wolf-mixing">code</a>).
+<a href="https://github.com/benwolf21/uriel"><img src="docs/uriel.png" alt="Uriel"></a>
+<br><b><a href="https://github.com/benwolf21/uriel">Uriel</a></b>: an EQ plug-in I designed and built in C++ with JUCE. Up to 24 bands over a live spectrum, linear phase, dynamic EQ and a resonance tamer, as AU and VST3. The page has a before-and-after video of a raw guitar take.
+</td>
+<td width="50%" valign="top">
+<a href="https://benwolf21.github.io/music-production-website/"><img src="docs/music-production-website.png" alt="Music Production Website"></a>
+<br><b><a href="https://benwolf21.github.io/music-production-website/">Music Production Website</a></b>: my site for custom beats, mixing and mastering, and full song production, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/music-production-website">code</a>).
 </td>
 </tr>
 </table>
 
-**Also built (private):** a macOS music-production app (Swift and Python) with a sound-recognition model, and audio plug-ins in C++ (JUCE). Before software I spent twelve years as a music producer and recording engineer.
+**Also built (private):** a macOS music-production app (Swift and Python) with a sound-recognition model, and more audio plug-ins in C++ (JUCE). Before software I spent twelve years as a music producer and recording engineer.
 
 **Tools I use:** Swift and SwiftUI, Python, JavaScript and Node.js, SQLite, C++ (JUCE), Git and GitHub, Xcode, macOS and iOS.
 
