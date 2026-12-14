@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.png" alt="Software implementation and technical support: software built around the people who use it, shown on an iPhone app, an Android app and a desktop audio plug-in" width="100%"></p>
+<p align="center"><img src="docs/banner.png" alt="Software implementation and technical support. Software built around the people who use it: map the workflow, build the software, test every feature, support the team. iPhone, Android, web and Mac audio plug-ins." width="100%"></p>
 
 ### Hi, I'm Benjamin (Ben) Abrahami
 
