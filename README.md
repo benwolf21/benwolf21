@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" width="100%" alt="Software built around the people who use it. An owl surrounded by my project icons."></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/banner.png"><img src="docs/banner.svg" width="100%" alt="Software built around the people who use it. An owl surrounded by my project icons."></picture></p>
 <p align="center"><b><a href="https://benwolf21.github.io/">Portfolio</a>　·　<a href="https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf">Résumé</a>　·　<a href="https://www.linkedin.com/in/benjamin-abrahami/">LinkedIn</a>　·　<a href="mailto:benjaminabrahami@gmail.com">Email</a></b></p>
 <h2>Hi, I’m Ben Abrahami</h2>
 <p>I work in English and French in Los Angeles. I’m looking for a role in <b>software implementation or technical support</b>. My projects start with problems I’ve met at the bakery counter and in 12 years of recording music.</p>
