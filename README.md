@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.png" alt="Benjamin Abrahami: I turn messy real-world processes into working software" width="100%"></p>
+<p align="center"><img src="docs/banner.png" alt="Software implementation and technical support: software built around the people who use it, shown on an iPhone app, an Android app and a desktop audio plug-in" width="100%"></p>
 
 ### Hi, I'm Benjamin (Ben) Abrahami
 
