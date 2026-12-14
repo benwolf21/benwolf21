@@ -1,8 +1,8 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.png"><img src="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.svg" width="100%" alt="Software built around the people who use it. An owl surrounded by my project icons."></picture></p>
 <p align="center"><b><a href="https://benwolf21.github.io/">Portfolio</a>　·　<a href="https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf">Résumé</a>　·　<a href="https://www.linkedin.com/in/benjamin-abrahami/">LinkedIn</a>　·　<a href="mailto:benjaminabrahami@gmail.com">Email</a></b></p>
 <h2>Hi, I’m Ben Abrahami</h2>
-<p>I work in English and French in Los Angeles. I’m looking for a role in <b>software implementation or technical support</b>. My projects start with problems I’ve met at the bakery counter and in 12 years of recording music.</p>
-<p><a href="https://benwolf21.github.io/bakery-orders/">Try Bakery Orders</a>　·　<a href="https://benwolf21.github.io/#tour">Watch the 1-minute tour</a>　·　<a href="https://github.com/benwolf21/technical-support-portfolio">Explore my support cases</a></p>
+<p>I work in <b>English and French</b> in Los Angeles. I’ve spent 12 years recording and mixing music, and I take custom orders at a bakery. My projects bring those two worlds together through <b>technical support, software QA and product training</b>.</p>
+<p><a href="https://benwolf21.github.io/bakery-orders/">Try Bakery Orders</a>　·　<a href="https://benwolf21.github.io/halo/">Compare audio · EN / FR</a>　·　<a href="https://github.com/benwolf21/technical-support-portfolio">Explore my support cases</a></p>
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/benwolf21/bakery-orders"><img src="docs/bakery-orders.png" alt="Bakery Orders"></a><br><b><a href="https://github.com/benwolf21/bakery-orders">Bakery Orders</a></b><br>A lost paper slip could mean a missed birthday cake. I mapped the handoffs from one counter order to three kitchen teams.<br><a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/knowledge-base/cake-ticket.md">See the bilingual fix</a></td>
@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/benwolf21/convert-flower"><img src="docs/convert-flower.png" alt="Convert Flower"></a><br><b><a href="https://github.com/benwolf21/convert-flower">Convert Flower</a></b><br>Why won’t a PDF open? This local file tool checks what’s inside before trusting the extension.<br><a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/troubleshooting/file-type.md">Reproduce a file mismatch</a></td>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a><br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b><br>Comparing the Rust limiter with the original C++ engine exposed a loudness meter that read 0.26 dB low.<br><a href="https://github.com/benwolf21/wolf-halo-rust#matches-the-original">Compare six settings</a></td>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a><br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b><br>Comparing the Rust limiter with the original C++ engine exposed a loudness meter that read 0.26 dB low.<br><a href="https://github.com/benwolf21/technical-support-portfolio/tree/main/audio">Inspect six audio tests</a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/benwolf21/uriel-eq"><img src="docs/uriel.png" alt="Uriel EQ"></a><br><b><a href="https://github.com/benwolf21/uriel-eq">Uriel EQ</a></b><br>An equalizer for macOS. The same guitar take plays twice at matched loudness so you can hear the effect of the EQ.<br><a href="https://github.com/benwolf21/uriel-eq#hear-it">Hear the guitar</a></td>
@@ -18,4 +18,4 @@
 </tr>
 </table>
 <h3>How I work</h3>
-<p>I map workflows, write requirements, design screens and check fixes against real tasks. Claude Code and Codex generate much of the code under my direction. You can <a href="https://github.com/benwolf21/technical-support-portfolio">replay an API request and inspect the resulting tickets in SQLite</a> using fictional data.</p>
+<p>I map workflows, write requirements and test fixes against real tasks. See the <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/qa.md">QA report</a> and <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/implementation/handoff.md">onboarding exercise</a>. Claude Code and Codex generate much of the code under my direction. You can <a href="https://github.com/benwolf21/technical-support-portfolio">replay an API request and inspect the resulting tickets in SQLite</a> using fictional data.</p>
