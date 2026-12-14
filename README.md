@@ -21,12 +21,12 @@ I turn messy real-world processes into working software, test it, and help the p
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/benwolf21/uriel"><img src="docs/uriel.png" alt="Uriel"></a>
-<br><b><a href="https://github.com/benwolf21/uriel">Uriel</a></b>: an EQ plug-in I designed and built in C++ with JUCE. Up to 24 bands over a live spectrum, linear phase, dynamic EQ and a resonance tamer, as AU and VST3. The page has a before-and-after video of a raw guitar take.
+<a href="https://github.com/benwolf21/uriel-eq"><img src="docs/uriel.png" alt="Uriel EQ"></a>
+<br><b><a href="https://github.com/benwolf21/uriel-eq">Uriel EQ</a></b>: an EQ plug-in I designed and built in C++ with JUCE. Up to 24 bands over a live spectrum, linear phase, dynamic EQ and a resonance tamer, as AU and VST3. The page has a before-and-after video of a raw guitar take.
 </td>
 <td width="50%" valign="top">
-<a href="https://benwolf21.github.io/music-production-website/"><img src="docs/music-production-website.png" alt="Music Production Website"></a>
-<br><b><a href="https://benwolf21.github.io/music-production-website/">Music Production Website</a></b>: my site for custom beats, mixing and mastering, and full song production, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/music-production-website">code</a>).
+<a href="https://benwolf21.github.io/wolf-mixing/"><img src="docs/music-production-website.png" alt="Music Production Website"></a>
+<br><b><a href="https://benwolf21.github.io/wolf-mixing/">Music Production Website</a></b>: my site for custom beats, mixing and mastering, and full song production, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/wolf-mixing">code</a>).
 </td>
 </tr>
 </table>
