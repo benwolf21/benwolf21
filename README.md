@@ -4,7 +4,7 @@ I turn messy real-world processes into working software, test it, and help the p
 
 **What I build:** I find a real problem, map the workflow, write the specification, and build the software with AI coding tools (Claude Code). Then I test every feature until it works the way the people using it need.
 
-**Featured project**
+**Featured projects**
 
 - [**Bakery Orders**](https://github.com/benwolf21/bakery-orders): at the bakery counter where I work, paper order slips kept getting lost between the counter and the kitchen. This app splits each order into a ticket for every kitchen section and tracks it to pickup. It has a Node.js and SQLite server, a SwiftUI iPhone and iPad app, voice order entry that runs on the phone, four languages and 103 automated tests.
 
