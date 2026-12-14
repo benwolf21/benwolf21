@@ -11,12 +11,12 @@ I turn messy real-world processes into working software, test it, and help the p
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/benwolf21/work-hours"><img src="docs/work-hours.png" alt="Work Hours"></a>
-<br><b><a href="https://github.com/benwolf21/work-hours">Work Hours</a></b>: for hourly workers. It reads the posted schedule from a photo, clocks you in when you arrive for a scheduled shift, shows your pay live to the cent, and learns your real take-home pay from a pay-stub photo. SwiftUI, Vision, Core Location, ActivityKit.
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/benwolf21/bakery-orders"><img src="docs/bakery-orders.png" alt="Bakery Orders"></a>
 <br><b><a href="https://github.com/benwolf21/bakery-orders">Bakery Orders</a></b>: at the bakery counter where I work, paper order slips kept getting lost between the counter and the kitchen. This app splits each order into a ticket for every kitchen section and tracks it to pickup. Node.js and SQLite server, SwiftUI iPhone and iPad app, voice orders on the phone, four languages, 103 tests.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/benwolf21/work-hours"><img src="docs/work-hours.png" alt="Work Hours"></a>
+<br><b><a href="https://github.com/benwolf21/work-hours">Work Hours</a></b>: for hourly workers. It reads the posted schedule from a photo, clocks you in when you arrive for a scheduled shift, shows your pay live to the cent, and learns your real take-home pay from a pay-stub photo. SwiftUI, Vision, Core Location, ActivityKit.
 </td>
 </tr>
 <tr>
