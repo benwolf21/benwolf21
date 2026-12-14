@@ -1,48 +1,31 @@
-<p align="center"><img src="docs/banner.svg" alt="Software implementation and technical support. Software built around the people who use it: I map the workflow, build the software, test every feature and support the team. An owl with raised wings under floating icons of apps I built and code doodles, with a hummingbird flying between them." width="100%"></p>
+# Ben Abrahami
+**Software implementation & technical support**　/　Los Angeles　/　English & French
 
-### Hi, I'm Benjamin (Ben) Abrahami
+[Portfolio](https://benwolf21.github.io/)　·　[Résumé](https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf)　·　[LinkedIn](https://www.linkedin.com/in/benjamin-abrahami/)　·　[Email](mailto:benjaminabrahami@gmail.com)
 
-I turn messy real-world processes into working software, test it, and help the people who use it. I'm looking for a role in **software implementation or technical support**. I'm bilingual French and English and based in Los Angeles.
+At the bakery where I work, a lost paper slip could mean a missed birthday cake. I mapped how a single order moves between the counter and the kitchen, wrote the requirements and tested the app on mobile devices and emulators.
 
-**What I build:** I find a real problem, map the workflow, write the specification, and build the software with AI coding tools (Claude Code). Then I test every feature until it works the way the people using it need.
+**[Try Bakery Orders](https://benwolf21.github.io/bakery-orders/)**　·　[Watch the 1-minute tour](https://benwolf21.github.io/#tour)　·　[Read the bilingual support case](https://github.com/benwolf21/technical-support-portfolio/blob/main/knowledge-base/cake-ticket.md)
 
-**Featured projects**
+[![Bakery Orders browser demo with the illustrated bakery menu](docs/catalog.png)](https://benwolf21.github.io/bakery-orders/)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/benwolf21/bakery-orders"><img src="docs/bakery-orders.png" alt="Bakery Orders"></a>
-<br><b><a href="https://github.com/benwolf21/bakery-orders">Bakery Orders</a></b>: at the bakery counter where I work, paper order slips kept getting lost between the counter and the kitchen. This app splits each order into a ticket for every kitchen section and tracks it to pickup. Node.js and SQLite server, SwiftUI iPhone and iPad app, Kotlin Android app, voice orders on the phone, four languages, 110 tests. <b><a href="https://benwolf21.github.io/bakery-orders/">Try the live demo</a></b>: it runs right in your browser, nothing to install.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/benwolf21/work-hours"><img src="docs/work-hours.png" alt="Work Hours"></a>
-<br><b><a href="https://github.com/benwolf21/work-hours">Work Hours</a></b>: for hourly workers. It reads the posted schedule from a photo, clocks you in when you arrive for a scheduled shift, shows your pay live to the cent, and learns your real take-home pay from a pay-stub photo. SwiftUI, Vision, Core Location, ActivityKit.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/benwolf21/uriel-eq"><img src="docs/uriel.png" alt="Uriel EQ"></a>
-<br><b><a href="https://github.com/benwolf21/uriel-eq">Uriel EQ</a></b>: an EQ plug-in I designed and built in C++ with JUCE. Up to 24 bands over a live spectrum, linear phase, dynamic EQ and a resonance tamer, as AU and VST3. The page has a before-and-after video of a raw guitar take.
-</td>
-<td width="50%" valign="top">
-<a href="https://benwolf21.github.io/wolf-mixing/"><img src="docs/music-production-website.png" alt="Music Production Website"></a>
-<br><b><a href="https://benwolf21.github.io/wolf-mixing/">Music Production Website</a></b>: my site for custom beats, mixing and mastering, and full song production, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/wolf-mixing">code</a>).
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/benwolf21/convert-flower"><img src="docs/convert-flower.png" alt="Convert Flower"></a>
-<br><b><a href="https://github.com/benwolf21/convert-flower">Convert Flower</a></b>: a file converter that runs on your own computer. It reads what a file really is before trusting its name, then converts images, video, audio, archives, spreadsheets and documents, and shows the GPS position and camera hidden in your photos before saving a clean copy. Python, with a web page and a command line, 42 tests.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a>
-<br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b>: my true-peak brickwall limiter as a VST3, Audio Unit, CLAP and standalone plug-in, written in Rust and proven against my original C++ engine: in six setups every output sample matches to within 0.00002, and the Audio Unit passes Apple's validator.
-</td>
-</tr>
-</table>
+## Three problems you can investigate
 
-**Also built (private):** a macOS music-production app (Swift and Python) with a sound-recognition model, and more audio plug-ins in C++ (JUCE). Before software I spent twelve years as a music producer and recording engineer.
+| Question | Evidence |
+| --- | --- |
+| **Where is the birthday cake ticket?** | A kitchen login opened the order form. Follow the [bug report](https://github.com/benwolf21/bakery-orders/issues/1), [fix](https://github.com/benwolf21/bakery-orders/pull/2) and [regression tests](https://github.com/benwolf21/bakery-orders/blob/main/test/navigation.test.js). |
+| **Did the order go in twice?** | [Replay a request and inspect SQLite](https://github.com/benwolf21/technical-support-portfolio). One order reaches three teams, even after a retry. |
+| **Why was an audio meter off by 0.26 dB?** | [Compare Wolf Halo in Rust and C++](https://github.com/benwolf21/wolf-halo-rust#matches-the-original) and see how a reference tone verifies the fix. |
 
-**Tools I use:** Swift and SwiftUI, Python, JavaScript and Node.js, SQLite, C++ (JUCE), Git and GitHub, Xcode, macOS and iOS.
+## More of my work
 
-**Contact:** benjaminabrahami@gmail.com
+- [Convert Flower](https://github.com/benwolf21/convert-flower) checks file contents when the extension is misleading and keeps conversions local.
+- [Work Hours](https://github.com/benwolf21/work-hours) includes a standalone Mac app for tracking shifts across two jobs and a source snapshot of the full mobile experience.
+- [Uriel EQ](https://github.com/benwolf21/uriel-eq#hear-it) lets you hear a guitar take before and after processing at matched loudness.
+
+I’ve spent 12 years as a [music producer and recording engineer](https://benwolf21.github.io/wolf-mixing/). I’m pursuing implementation and support roles where I can work directly with users in English and French.
+
+**How I work**<br>
+I define the workflow, design screens, write specifications and check behavior against real tasks. Claude Code and Codex generate much of the implementation under my direction. The public bakery demo uses fictional data. The [pilot plan](https://github.com/benwolf21/technical-support-portfolio/blob/main/implementation/pilot.md) describes how I would evaluate it with a team.
+
+<img src="docs/banner.svg" alt="An owl surrounded by icons from my software projects" width="100%">
