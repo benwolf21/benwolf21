@@ -12,7 +12,7 @@ I turn messy real-world processes into working software, test it, and help the p
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/benwolf21/bakery-orders"><img src="docs/bakery-orders.png" alt="Bakery Orders"></a>
-<br><b><a href="https://github.com/benwolf21/bakery-orders">Bakery Orders</a></b>: at the bakery counter where I work, paper order slips kept getting lost between the counter and the kitchen. This app splits each order into a ticket for every kitchen section and tracks it to pickup. Node.js and SQLite server, SwiftUI iPhone and iPad app, Kotlin Android app, voice orders on the phone, four languages, 110 tests.
+<br><b><a href="https://github.com/benwolf21/bakery-orders">Bakery Orders</a></b>: at the bakery counter where I work, paper order slips kept getting lost between the counter and the kitchen. This app splits each order into a ticket for every kitchen section and tracks it to pickup. Node.js and SQLite server, SwiftUI iPhone and iPad app, Kotlin Android app, voice orders on the phone, four languages, 110 tests. <b><a href="https://benwolf21.github.io/bakery-orders/">Try the live demo</a></b>: it runs right in your browser, nothing to install.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/benwolf21/work-hours"><img src="docs/work-hours.png" alt="Work Hours"></a>
