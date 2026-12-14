@@ -52,15 +52,12 @@ assert profile.motion["source"] == profile.motion["img"], "Use one revision for 
 assert profile.projects and len(set(profile.projects)) == len(profile.projects)
 print(f"Checked {len(profile.projects)} project images and both banner formats")
 
-# Both routes must reach the same exercise, including the timing lab
-# below the listening player. The player alone uses #fr.
-for path, english, french in [
-    ("counter/", "", "#fr"),
-    ("halo/channel/", "", "#fr"),
-    ("halo/", "#lab", "#lab-fr"),
-    ("pilot/", "", "#fr"),
-]:
-    for fragment, language in [(english, "en"), (french, "fr")]:
+# Each scenario opens in the requested language.
+for path in ["counter/", "pilot/"]:
+    for fragment, language in [("", "en"), ("#fr", "fr")]:
         target = ("https://benwolf21.github.io/" + path + fragment, language)
         assert target in profile.links, f"Missing case link {target}"
-print("Checked English and French links for four exercises")
+for path in ["sql/routing-diff.sql", "api/replay.mjs", "sql/cancel-review.sql"]:
+    url = "https://github.com/benwolf21/technical-support-portfolio/blob/main/" + path
+    assert (url, "en") in profile.links, f"Missing investigation link {url}"
+print("Checked both languages and SQL/API evidence")
