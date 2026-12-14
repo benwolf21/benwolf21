@@ -20,10 +20,7 @@ I turn messy real-world processes into working software, test it, and help the p
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/benwolf21/logic2flp"><img src="docs/logic2flp.png" alt="Logic2FLP"></a>
-<br><b><a href="https://github.com/benwolf21/logic2flp">Logic2FLP</a></b>: a Mac app that converts Logic Pro projects into FL Studio projects and back (arrangement, notes, tempo, mixer, sends, plug-ins) and lists what could not cross. SwiftUI app with a Python converter, regression-tested on 1,066 real projects.
-</td>
+
 <td width="50%" valign="top">
 <a href="https://benwolf21.github.io/wolf-mixing/"><img src="docs/wolf-mixing.png" alt="Wolf Mixing"></a>
 <br><b><a href="https://benwolf21.github.io/wolf-mixing/">Wolf Mixing</a></b>: my music production and mixing website, in English and French, hosted on GitHub Pages (<a href="https://github.com/benwolf21/wolf-mixing">code</a>).
