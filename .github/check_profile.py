@@ -79,35 +79,20 @@ gallery = ["bakery-orders", "work-hours", "convert-flower",
 assert profile.projects == [Path("docs", name + ".png") for name in gallery], profile.projects
 print(f"Checked {len(profile.projects)} project images and both banner formats")
 
-# A generic support link opens the duplicate-order case instead of the correction.
-for language in ("en", "fr"):
-    href = f"https://benwolf21.github.io/counter/#{language}-5"
-    assert (href, language) in profile.intro, f"Missing correction case before the gallery: {href}"
-
-# Each scenario opens in the requested language.
+# One destination per project. Keep the six original images in order.
 assert profile.details == 0
 assert len(profile.cards) == len(gallery)
-exercises = ["counter/", "shifts/", "imports/", "queue/", "payment/",
-             "pagination/", "pilot/", "adoption/"]
-for index, path in enumerate(exercises):
-    for fragment, language in [("", "en"), ("#fr", "fr")]:
-        target = ("https://benwolf21.github.io/" + path + fragment, language)
-        assert target in profile.visible, f"Missing visible case link {target}"
-        if index < 3:
-            assert target in profile.cards[index], f"Wrong project card for {target}"
-for path in ["sql/routing-diff.sql", "api/replay.mjs", "sql/cancel-review.sql"]:
-    url = "https://github.com/benwolf21/technical-support-portfolio/blob/main/" + path
-    assert (url, "en") in profile.links, f"Missing investigation link {url}"
-for path in [
-    "technical-support-portfolio/blob/main/troubleshooting/retries.md#did-the-corrected-inscription-reach-the-baker",
-    "technical-support-portfolio/tree/main/pagination",
-    "convert-flower/pull/15",
-    "convert-flower/blob/main/tests/test_json_review.py",
-    "benwolf21.github.io/blob/main/qa/browser.mjs",
-    "convert-flower/blob/main/docs/reconcile.md",
-    "convert-flower/blob/main/tests/test_check_join.py",
-    "work-hours/pull/4",
-    "work-hours#try-the-recovery-in-one-minute",
-]:
-    assert ("https://github.com/benwolf21/" + path, "en") in profile.links, path
-print("Checked the correction case, eight bilingual exercises and the SQL, API, import and recovery evidence")
+for card, repo in zip(profile.cards, [
+    "bakery-orders", "work-hours", "convert-flower", "wolf-halo-rust", "uriel-eq", None
+]):
+    url = ("https://github.com/benwolf21/" + repo if repo
+           else "https://benwolf21.github.io/wolf-mixing/")
+    assert card == {(url, "en")}, card
+for path, language in [("", "en"), ("fr.html", "fr"), ("Benjamin-Abrahami-Resume.pdf", "en"),
+                       ("bakery-orders/", "en")]:
+    assert ("https://benwolf21.github.io/" + path, language) in profile.intro
+for language in ("en", "fr"):
+    target = (f"https://benwolf21.github.io/counter/#{language}-5", language)
+    assert target in profile.links and target not in profile.visible
+assert ("https://github.com/benwolf21/technical-support-portfolio", "en") in profile.links
+print("Checked six project destinations, both portfolio languages and the optional bakery example")

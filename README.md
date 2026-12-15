@@ -1,46 +1,25 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.png"><img src="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.svg" width="100%" alt="Software built around the people who use it. An owl surrounded by my project icons."></picture></p>
-<p align="center"><b><a href="https://benwolf21.github.io/">Portfolio</a>　·　<a href="https://benwolf21.github.io/fr.html" lang="fr">Portfolio en français</a>　·　<a href="https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf">Résumé</a>　·　<a href="https://www.linkedin.com/in/benjamin-abrahami/">LinkedIn</a>　·　<a href="mailto:benjaminabrahami@gmail.com">Email</a></b></p>
-<h2>Hi, I’m Ben Abrahami</h2>
-<p><b>Los Angeles · English and French</b><br>I’m looking for roles in software testing (QA), technical support, implementation or customer success.</p>
-<p>I take custom cake orders at a bakery. That work inspired a software test for Bakery Orders. Does a correction at the counter reach the baker before they start writing?</p>
-<p>In this practice case, the baker’s ticket still says “Happy Birthday” after the customer asks for <span lang="fr">“Bonne fête, Léa !”</span>. What would you tell the cashier?</p>
-<p><b><a href="https://benwolf21.github.io/counter/#en-5">Try the case in English</a>　·　<a href="https://benwolf21.github.io/counter/#fr-5" lang="fr">Essayer le cas en français</a></b></p>
-<p><a href="https://benwolf21.github.io/bakery-orders/">Try Bakery Orders</a>　·　<a href="https://benwolf21.github.io/#tour">Watch the walkthrough</a>　·　<a href="https://github.com/benwolf21/technical-support-portfolio">Browse the case studies</a></p>
-<h3>Selected projects</h3>
-<table><tr>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/bakery-orders"><img src="docs/bakery-orders.png" alt="Bakery Orders"></a><br><b><a href="https://github.com/benwolf21/bakery-orders">Bakery Orders</a></b><br>A cashier taps twice and three kitchen slips print. How many cakes should the baker make?<br><a href="https://benwolf21.github.io/counter/">Check the order</a> · <a href="https://benwolf21.github.io/counter/#fr" lang="fr">Vérifier la commande</a></td>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/work-hours"><img src="docs/work-hours.png" alt="Work Hours mobile edition showing the schedule and shift estimates"></a><br><b><a href="https://github.com/benwolf21/work-hours">Work Hours</a></b><br>Two shifts are saved, but the total is missing. Fix one hourly rate without counting the same shift twice. The image shows the mobile app.<br><a href="https://benwolf21.github.io/shifts/">Try the repair</a> · <a href="https://benwolf21.github.io/shifts/#fr" lang="fr">Corriger le taux</a></td>
+<h2>Hi, I’m Ben Abrahami.</h2>
+<p>I work at a bakery in Los Angeles and take orders in English and French. If someone calls back to change the name on a cake, I need to know the baker got the message. That’s where I got the idea for <a href="https://benwolf21.github.io/bakery-orders/">Bakery Orders</a>.</p>
+<p>I’m looking for work in software testing or technical support.</p>
+<p><a href="https://benwolf21.github.io/">Portfolio</a> · <a href="https://benwolf21.github.io/fr.html" lang="fr">En français</a> · <a href="https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf">Résumé</a> · <a href="https://www.linkedin.com/in/benjamin-abrahami/">LinkedIn</a> · <a href="mailto:benjaminabrahami@gmail.com">Email</a></p>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/bakery-orders"><img src="docs/bakery-orders.png" alt="Bakery Orders"><br><b>Bakery Orders</b></a><br>I designed a way for the counter and kitchen to follow the same order.</td>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/work-hours"><img src="docs/work-hours.png" alt="Work Hours mobile edition showing the schedule and shift estimates"><br><b>Work Hours</b></a><br>A shift tracker that estimates pay across different jobs.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/convert-flower"><img src="docs/convert-flower.png" alt="Convert Flower"></a><br><b><a href="https://github.com/benwolf21/convert-flower">Convert Flower</a></b><br>Three requests, three contacts. Two people could still get the wrong message. Check each match before sending anything.<br><a href="https://benwolf21.github.io/imports/">Check the import</a> · <a href="https://benwolf21.github.io/imports/#fr" lang="fr">Vérifier les contacts</a></td>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"></a><br><b><a href="https://github.com/benwolf21/wolf-halo-rust">Wolf Halo</a></b><br>Comparing the Rust limiter with the original C++ engine exposed a loudness meter that read 0.26 dB low.<br><a href="https://github.com/benwolf21/technical-support-portfolio/tree/main/audio">Inspect six audio tests</a> · <a href="https://benwolf21.github.io/halo/">Hear the limiter</a> · <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/audio/stereo.md">Check stereo exports with Python</a></td>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/convert-flower"><img src="docs/convert-flower.png" alt="Convert Flower"><br><b>Convert Flower</b></a><br>A tool for checking and converting files on your computer.</td>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/wolf-halo-rust"><img src="docs/wolf-halo-rust.png" alt="Wolf Halo"><br><b>Wolf Halo</b></a><br>An audio limiter.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/benwolf21/uriel-eq"><img src="docs/uriel.png" alt="Uriel EQ"></a><br><b><a href="https://github.com/benwolf21/uriel-eq">Uriel EQ</a></b><br>This EQ reported 47 samples of delay at startup, then 58 on the first block. The fix keeps bypass aligned.<br><a href="https://github.com/benwolf21/uriel-eq#hear-it">Hear the guitar</a> · <a href="https://github.com/benwolf21/uriel-eq/pull/1">Check the timing fix</a></td>
-<td width="50%" valign="top"><a href="https://benwolf21.github.io/wolf-mixing/"><img src="docs/music-production-website.png" alt="Music production"></a><br><b><a href="https://benwolf21.github.io/wolf-mixing/">Music production</a></b><br>My studio site walks artists through beat licensing, mixing and production in English and French.<br><a href="https://benwolf21.github.io/wolf-mixing/fr.html">Visit in French</a></td>
+<td width="50%" valign="top"><a href="https://github.com/benwolf21/uriel-eq"><img src="docs/uriel.png" alt="Uriel EQ"><br><b>Uriel EQ</b></a><br>An equalizer.</td>
+<td width="50%" valign="top"><a href="https://benwolf21.github.io/wolf-mixing/"><img src="docs/music-production-website.png" alt="Music production"><br><b>Music production</b></a><br>My studio website in English and French.</td>
 </tr>
 </table>
-<h3>Try a case in English or French</h3>
-<ul>
-<li><a href="https://benwolf21.github.io/queue/">Who needs a reply first?</a> · <a href="https://benwolf21.github.io/queue/#fr" lang="fr">À qui répondre en premier ?</a> — See why an automatic email can hide an 80-minute wait.</li>
-<li><a href="https://benwolf21.github.io/payment/">Why did Cancel clear a balance?</a> · <a href="https://benwolf21.github.io/payment/#fr" lang="fr">Pourquoi le solde a-t-il disparu ?</a> — Compare the old and fixed versions in four checkout languages.</li>
-<li><a href="https://benwolf21.github.io/pagination/">Find the missing request</a> · <a href="https://benwolf21.github.io/pagination/#fr" lang="fr">Retrouver la demande oubliée</a> — Five people asked for help. Only four made it onto the next shift’s list.</li>
-<li><a href="https://benwolf21.github.io/pilot/">Is the team ready to switch?</a> · <a href="https://benwolf21.github.io/pilot/#fr" lang="fr">L’équipe est-elle prête ?</a> — The app looks faster, but a baker missed a name change.</li>
-<li><a href="https://benwolf21.github.io/adoption/">Who needs a check-in?</a> · <a href="https://benwolf21.github.io/adoption/#fr" lang="fr">Avec qui faire le point ?</a> — One person handled every handoff for a team. Check who was on duty before recommending training.</li>
-</ul>
-<p>I map workflows, write requirements and test fixes against real tasks. Claude Code and Codex generate much of the code under my direction. The support exercises use fictional customer data.</p>
 <details>
-<summary><b>View bug reports, test results and source code</b></summary>
-<h3>QA investigations</h3>
-<ul>
-<li><b>Bakery Orders</b> · <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/troubleshooting/retries.md#did-the-corrected-inscription-reach-the-baker">two-tablet test</a> · <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/knowledge-base/cake-ticket.md">Read the support reply</a> · <a href="https://github.com/benwolf21/bakery-orders/issues/1">Bug report</a> · <a href="https://benwolf21.github.io/transcript.html#fr" lang="fr">Transcription en français</a></li>
-<li><b>Work Hours</b> · <a href="https://github.com/benwolf21/work-hours#try-the-recovery-in-one-minute">Try the Mac practice ledger</a> · <a href="https://github.com/benwolf21/work-hours/pull/1">Recovery tests</a> · <a href="https://github.com/benwolf21/work-hours/pull/4">Repair a saved rate</a></li>
-<li><b>Convert Flower</b> · <a href="https://github.com/benwolf21/convert-flower/pull/19">Review the fix</a></li>
-<li><b>Missing request</b> · <a href="https://github.com/benwolf21/technical-support-portfolio/tree/main/pagination">See the test</a></li>
-<li><b>Data conversion · Why did two different readings export as the same number?</b> The converter rounded two distinct JSON values to the same decimal. <a href="https://github.com/benwolf21/convert-flower/pull/15">Review the fix</a> · <a href="https://github.com/benwolf21/convert-flower/blob/main/tests/test_json_review.py">Check the JSON comparison tests</a></li>
-<li><b>Localization · Does the decision survive a language switch?</b> A Playwright test switches to French after a failed recovery and checks the downloaded handoff against the screen. <a href="https://github.com/benwolf21/benwolf21.github.io/blob/main/qa/browser.mjs">Inspect the browser tests</a></li>
-<li><b>Import validation · Why did a missing order pass the row count check?</b> A duplicate contact offset a missing match. <a href="https://github.com/benwolf21/convert-flower/blob/main/docs/reconcile.md">Reproduce it with Convert Flower</a> · <a href="https://github.com/benwolf21/convert-flower/blob/main/tests/test_check_join.py">Inspect the Python tests</a></li>
-<li><b>SQL · Which station got the wrong item?</b> A simulated cake and tart swap passes a totals check. <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/sql/routing-diff.sql">Compare individual lines in SQL</a> · <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/api/replay.mjs">Run the API exercise</a></li>
-<li><b>Regression testing · Why did Cancel mark an order paid?</b> <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/troubleshooting/cancel-payment.md">Read the investigation</a> · <a href="https://github.com/benwolf21/technical-support-portfolio/blob/main/sql/cancel-review.sql">Inspect the SQL</a> · <a href="https://github.com/benwolf21/bakery-orders/pull/4">Review the fix</a></li>
-</ul>
+<summary>How I work</summary>
+<p>I decide what the app needs to do, write down the steps and test them. I use Claude Code and Codex for much of the programming.</p>
+<p>One test starts with the baker looking at an order. The cashier changes the message on the cake. I check which version the baker sees. You can try the same situation with a sample order in <a href="https://benwolf21.github.io/counter/#en-5">English</a> or <a href="https://benwolf21.github.io/counter/#fr-5" lang="fr">French</a>.</p>
+<p><a href="https://github.com/benwolf21/technical-support-portfolio">My support and testing examples</a></p>
 </details>
