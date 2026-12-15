@@ -12,6 +12,7 @@ class Artwork(HTMLParser):
         self.motion = {}
         self.links = set()
         self.visible = set()
+        self.intro = set()
         self.cards = []
         self.card = None
         self.details = 0
@@ -36,6 +37,8 @@ class Artwork(HTMLParser):
             self.links.add(target)
             if not self.details:
                 self.visible.add(target)
+                if not self.cards:
+                    self.intro.add(target)
                 if self.card is not None:
                     self.card.add(target)
             assert (link.scheme == "https" and link.hostname) or (
@@ -76,6 +79,11 @@ gallery = ["bakery-orders", "work-hours", "convert-flower",
 assert profile.projects == [Path("docs", name + ".png") for name in gallery], profile.projects
 print(f"Checked {len(profile.projects)} project images and both banner formats")
 
+# A generic support link opens the duplicate-order case instead of the correction.
+for language in ("en", "fr"):
+    href = f"https://benwolf21.github.io/counter/#{language}-5"
+    assert (href, language) in profile.intro, f"Missing correction case before the gallery: {href}"
+
 # Each scenario opens in the requested language.
 assert profile.details == 0
 assert len(profile.cards) == len(gallery)
@@ -102,4 +110,4 @@ for path in [
     "work-hours#try-the-recovery-in-one-minute",
 ]:
     assert ("https://github.com/benwolf21/" + path, "en") in profile.links, path
-print("Checked all eight bilingual exercises and the SQL, API, import and recovery evidence")
+print("Checked the correction case, eight bilingual exercises and the SQL, API, import and recovery evidence")

@@ -1,9 +1,10 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.png"><img src="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.svg" width="100%" alt="Software built around the people who use it. An owl surrounded by my project icons."></picture></p>
 <p align="center"><b><a href="https://benwolf21.github.io/">Portfolio</a>　·　<a href="https://benwolf21.github.io/fr.html" lang="fr">Portfolio en français</a>　·　<a href="https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf">Résumé</a>　·　<a href="https://www.linkedin.com/in/benjamin-abrahami/">LinkedIn</a>　·　<a href="mailto:benjaminabrahami@gmail.com">Email</a></b></p>
 <h2>Hi, I’m Ben Abrahami</h2>
-<p><b>Los Angeles · English and French</b></p>
-<p>I take custom cake orders at a bakery. When a customer changes a name on a cake, how do we make sure the baker gets the correction? Bakery Orders lets you try that situation yourself.</p>
-<p>I’m looking for work in software testing (QA), technical support, implementation or customer success. I like finding out what went wrong and helping people get back to work.</p>
+<p><b>Los Angeles · English and French</b><br>I’m looking for roles in software testing (QA), technical support, implementation or customer success.</p>
+<p>I take custom cake orders at a bakery. That work inspired a software test for Bakery Orders. Does a correction at the counter reach the baker before they start writing?</p>
+<p>In this practice case, the baker’s ticket still says “Happy Birthday” after the customer asks for <span lang="fr">“Bonne fête, Léa !”</span>. What would you tell the cashier?</p>
+<p><b><a href="https://benwolf21.github.io/counter/#en-5">Try the case in English</a>　·　<a href="https://benwolf21.github.io/counter/#fr-5" lang="fr">Essayer le cas en français</a></b></p>
 <p><a href="https://benwolf21.github.io/bakery-orders/">Try Bakery Orders</a>　·　<a href="https://benwolf21.github.io/#tour">Watch the walkthrough</a>　·　<a href="https://github.com/benwolf21/technical-support-portfolio">Browse the case studies</a></p>
 <h3>Selected projects</h3>
 <table><tr>
@@ -25,7 +26,7 @@
 <li><a href="https://benwolf21.github.io/payment/">Why did Cancel clear a balance?</a> · <a href="https://benwolf21.github.io/payment/#fr" lang="fr">Pourquoi le solde a-t-il disparu ?</a> — Compare the old and fixed versions in four checkout languages.</li>
 <li><a href="https://benwolf21.github.io/pagination/">Find the missing request</a> · <a href="https://benwolf21.github.io/pagination/#fr" lang="fr">Retrouver la demande oubliée</a> — Five people asked for help. Only four made it onto the next shift’s list.</li>
 <li><a href="https://benwolf21.github.io/pilot/">Is the team ready to switch?</a> · <a href="https://benwolf21.github.io/pilot/#fr" lang="fr">L’équipe est-elle prête ?</a> — The app looks faster, but a baker missed a name change.</li>
-<li><a href="https://benwolf21.github.io/adoption/">Who still needs training?</a> · <a href="https://benwolf21.github.io/adoption/#fr" lang="fr">Qui a besoin de formation ?</a> — One person handled every handoff for a team. Plan the follow-up.</li>
+<li><a href="https://benwolf21.github.io/adoption/">Who needs a check-in?</a> · <a href="https://benwolf21.github.io/adoption/#fr" lang="fr">Avec qui faire le point ?</a> — One person handled every handoff for a team. Check who was on duty before recommending training.</li>
 </ul>
 <p>I map workflows, write requirements and test fixes against real tasks. Claude Code and Codex generate much of the code under my direction. The support exercises use fictional customer data.</p>
 <details>
