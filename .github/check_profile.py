@@ -11,12 +11,33 @@ class Artwork(HTMLParser):
         self.projects = []
         self.motion = {}
         self.links = set()
+        self.visible = set()
+        self.cards = []
+        self.card = None
+        self.details = 0
+
+    def handle_endtag(self, tag):
+        if tag == "td":
+            self.card = None
+        if tag == "details":
+            self.details -= 1
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "details":
+            self.details += 1
+        if tag == "td":
+            assert not self.details, "Keep the gallery expanded"
+            self.card = set()
+            self.cards.append(self.card)
         if tag == "a":
             link = urlsplit(attrs["href"])
-            self.links.add((attrs["href"], attrs.get("lang", "en")))
+            target = (attrs["href"], attrs.get("lang", "en"))
+            self.links.add(target)
+            if not self.details:
+                self.visible.add(target)
+                if self.card is not None:
+                    self.card.add(target)
             assert (link.scheme == "https" and link.hostname) or (
                 link.scheme == "mailto" and "@" in link.path
             ), link
@@ -56,10 +77,16 @@ assert profile.projects == [Path("docs", name + ".png") for name in gallery], pr
 print(f"Checked {len(profile.projects)} project images and both banner formats")
 
 # Each scenario opens in the requested language.
-for path in ["adoption/", "pagination/", "counter/", "imports/", "pilot/"]:
+assert profile.details == 0
+assert len(profile.cards) == len(gallery)
+exercises = ["counter/", "shifts/", "imports/", "queue/", "payment/",
+             "pagination/", "pilot/", "adoption/"]
+for index, path in enumerate(exercises):
     for fragment, language in [("", "en"), ("#fr", "fr")]:
         target = ("https://benwolf21.github.io/" + path + fragment, language)
-        assert target in profile.links, f"Missing case link {target}"
+        assert target in profile.visible, f"Missing visible case link {target}"
+        if index < 3:
+            assert target in profile.cards[index], f"Wrong project card for {target}"
 for path in ["sql/routing-diff.sql", "api/replay.mjs", "sql/cancel-review.sql"]:
     url = "https://github.com/benwolf21/technical-support-portfolio/blob/main/" + path
     assert (url, "en") in profile.links, f"Missing investigation link {url}"
@@ -75,4 +102,4 @@ for path in [
     "work-hours#try-the-recovery-in-one-minute",
 ]:
     assert ("https://github.com/benwolf21/" + path, "en") in profile.links, path
-print("Checked all five bilingual exercises and the SQL, API, import and recovery evidence")
+print("Checked all eight bilingual exercises and the SQL, API, import and recovery evidence")
