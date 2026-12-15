@@ -1,7 +1,9 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.png"><img src="https://raw.githubusercontent.com/benwolf21/benwolf21/2ced6c2dbefe8c38547ccc0c4b7e4e8fa38e16d0/docs/banner.svg" width="100%" alt="Software built around the people who use it. An owl surrounded by my project icons."></picture></p>
 <h2>Hi, I’m Ben Abrahami.</h2>
-<p>I work at a bakery in Los Angeles and take orders in English and French. If someone calls back to change the name on a cake, I need to know the baker got the message. That’s where I got the idea for <a href="https://benwolf21.github.io/bakery-orders/">Bakery Orders</a>.</p>
-<p>I’m looking for work in software testing or technical support.</p>
+<p>I design and test software in Los Angeles, and I work in English and French. Before software, I spent 12 years as a music producer and recording engineer.</p>
+<p>I like building tools I’d use myself. With Work Hours, I can see what a week of shifts adds up to before payday. With Convert Flower, I can change a file’s format without sending it to a website.</p>
+<p>I draw up the screens, write down how they should work, then try to break my own design. In <a href="https://benwolf21.github.io/bakery-orders/">Bakery Orders</a>, for example, a cashier can tap Submit twice if the tablet freezes. I check that the kitchen gets the order exactly once.</p>
+<p>I’m looking for a role in <strong>software testing or technical support</strong> where I can work directly with the people using the product.</p>
 <p><a href="https://benwolf21.github.io/">Portfolio</a> · <a href="https://benwolf21.github.io/fr.html" lang="fr">En français</a> · <a href="https://benwolf21.github.io/Benjamin-Abrahami-Resume.pdf">Résumé</a> · <a href="https://www.linkedin.com/in/benjamin-abrahami/">LinkedIn</a> · <a href="mailto:benjaminabrahami@gmail.com">Email</a></p>
 <table>
 <tr>
