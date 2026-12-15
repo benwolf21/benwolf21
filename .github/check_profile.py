@@ -49,7 +49,10 @@ profile = Artwork()
 profile.feed(Path("README.md").read_text(encoding="utf-8"))
 profile.close()
 assert profile.motion["source"] == profile.motion["img"], "Use one revision for both banners"
-assert profile.projects and len(set(profile.projects)) == len(profile.projects)
+# Keep all six cards visible, with the three general software projects first.
+gallery = ["bakery-orders", "work-hours", "convert-flower",
+           "wolf-halo-rust", "uriel", "music-production-website"]
+assert profile.projects == [Path("docs", name + ".png") for name in gallery], profile.projects
 print(f"Checked {len(profile.projects)} project images and both banner formats")
 
 # Each scenario opens in the requested language.
