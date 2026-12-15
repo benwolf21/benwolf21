@@ -53,7 +53,7 @@ assert profile.projects and len(set(profile.projects)) == len(profile.projects)
 print(f"Checked {len(profile.projects)} project images and both banner formats")
 
 # Each scenario opens in the requested language.
-for path in ["counter/", "imports/", "pilot/"]:
+for path in ["pagination/", "counter/", "imports/", "pilot/"]:
     for fragment, language in [("", "en"), ("#fr", "fr")]:
         target = ("https://benwolf21.github.io/" + path + fragment, language)
         assert target in profile.links, f"Missing case link {target}"
@@ -62,6 +62,7 @@ for path in ["sql/routing-diff.sql", "api/replay.mjs", "sql/cancel-review.sql"]:
     assert (url, "en") in profile.links, f"Missing investigation link {url}"
 for path in [
     "technical-support-portfolio/blob/main/troubleshooting/retries.md#did-the-corrected-inscription-reach-the-baker",
+    "technical-support-portfolio/tree/main/pagination",
     "convert-flower/pull/15",
     "convert-flower/blob/main/tests/test_json_review.py",
     "benwolf21.github.io/blob/main/qa/browser.mjs",
@@ -70,4 +71,4 @@ for path in [
     "work-hours/pull/4",
 ]:
     assert ("https://github.com/benwolf21/" + path, "en") in profile.links, path
-print("Checked all three bilingual exercises and the SQL, API, import and recovery evidence")
+print("Checked all four bilingual exercises and the SQL, API, import and recovery evidence")
