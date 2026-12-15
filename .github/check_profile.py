@@ -61,6 +61,10 @@ for path in ["sql/routing-diff.sql", "api/replay.mjs", "sql/cancel-review.sql"]:
     url = "https://github.com/benwolf21/technical-support-portfolio/blob/main/" + path
     assert (url, "en") in profile.links, f"Missing investigation link {url}"
 for path in [
+    "technical-support-portfolio/blob/main/troubleshooting/retries.md#did-the-corrected-inscription-reach-the-baker",
+    "convert-flower/pull/15",
+    "convert-flower/blob/main/tests/test_json_review.py",
+    "benwolf21.github.io/blob/main/qa/browser.mjs",
     "convert-flower/blob/main/docs/reconcile.md",
     "convert-flower/blob/main/tests/test_check_join.py",
     "work-hours/pull/4",
